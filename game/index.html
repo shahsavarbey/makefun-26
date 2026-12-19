@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SKY HARBOR: Azure Archipelago Air Rally — Flight Game</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #0b2a4a;
+      font-family: Verdana, 'Trebuchet MS', Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      color: #fffdf4;
+      overflow: hidden;
+    }
+    #game-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    canvas {
+      display: block;
+      box-shadow: 0 12px 36px rgba(0,0,0,0.6);
+      border-radius: 6px;
+      cursor: crosshair;
+      background-color: #0e3b62;
+    }
+    .instructions {
+      margin-top: 14px;
+      font-size: 13px;
+      color: #ffb703;
+      text-align: center;
+      max-width: 1280px;
+      line-height: 1.4;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+    }
+  </style>
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="game" width="1280" height="720"></canvas>
+    <div class="instructions">
+      W/S climb/dive, A/D bank, Shift/Ctrl throttle, Space brake, G gear, V cockpit/chase, U autopilot, thread the rings then land on the gold runway.
+    </div>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
